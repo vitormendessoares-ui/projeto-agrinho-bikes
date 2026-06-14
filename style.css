@@ -1,0 +1,264 @@
+/* ==========================================================================
+   CONFIGURAÇÕES GERAIS (ESTILO INDUSTRIAL / MECÂNICO)
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f7; /* Fundo cinza claro que lembra galpão de oficina */
+    color: #2c3e50; /* Texto em tom grafite escuro */
+    line-height: 1.6;
+}
+
+/* Links globais */
+a {
+    color: #e67e22; /* Laranja metálico para destaques */
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    color: #d35400;
+}
+
+/* ==========================================================================
+   CABECALHO (O GUIDÃO DO SITE)
+   ========================================================================== */
+header {
+    background-color: #1a252f; /* Preto carbono/asfalto */
+    color: #ffffff;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 5px solid #e67e22; /* Linha laranja simulando o aro */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.logo h1 {
+    font-size: 24px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #e67e22;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+header nav ul li a {
+    color: #ecf0f1;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 20px; /* Bordas arredondadas imitando pneus */
+}
+
+/* Efeito ao passar o mouse nos botões do menu */
+header nav ul li a:hover {
+    background-color: #e67e22;
+    color: #fff;
+}
+
+/* ==========================================================================
+   CONTEÚDO PRINCIPAL (O QUADRO DA BIKE)
+   ========================================================================== */
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: #ffffff;
+    padding: 40px;
+    margin-bottom: 30px;
+    border-radius: 15px; /* Bordas suaves */
+    box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+    border-left: 6px solid #34495e; /* Detalhe lateral em metal escuro */
+}
+
+h2 {
+    color: #1a252f;
+    font-size: 28px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    border-bottom: 2px dashed #bdc3c7; /* Linha tracejada que lembra uma corrente de bike */
+    padding-bottom: 10px;
+}
+
+h3 {
+    color: #e67e22;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+ul {
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* Divisórias customizadas */
+hr {
+    border: 0;
+    height: 4px;
+    background: repeating-linear-gradient(90deg, #e67e22, #e67e22 10px, #34495e 10px, #34495e 20px); /* Padrão mecânico bicromático */
+    margin: 40px 0;
+    border-radius: 2px;
+}
+
+/* ==========================================================================
+   TABELA DE TIPOS DE BIKE (A ENGRENAGEM/CASSETE)
+   ========================================================================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+    font-size: 16px;
+    text-align: left;
+    border-radius: 8px;
+    overflow: hidden; /* Garante que as bordas fiquem arredondadas */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+table th {
+    background-color: #34495e; /* Cinza aço escuro */
+    color: #ffffff;
+    font-weight: bold;
+    padding: 15px;
+}
+
+table td {
+    padding: 15px;
+    border-bottom: 1px solid #style;
+    background-color: #fff;
+}
+
+/* Efeito zebrado na tabela */
+table tr:nth-child(even) td {
+    background-color: #f8f9fa;
+}
+
+/* Destaque ao passar o mouse na linha da tabela */
+table tr:hover td {
+    background-color: #f1f2f6;
+    color: #e67e22;
+}
+
+/* ==========================================================================
+   FORMULÁRIO (A CAIXA DE FERRAMENTAS)
+   ========================================================================== */
+form {
+    background-color: #fdfefe;
+    padding: 25px;
+    border: 2px solid #bdc3c7;
+    border-radius: 12px;
+}
+
+form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #34495e;
+}
+
+form input[type="text"],
+form input[type="email"],
+form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #bdc3c7;
+    border-radius: 25px; /* Formato oval lembrando elos de corrente e pneus */
+    outline: none;
+    font-size: 15px;
+    transition: border-color 0.3s;
+}
+
+/* Ajuste específico para a caixa de texto grande */
+form textarea {
+    border-radius: 15px;
+    resize: vertical;
+}
+
+/* Quando o usuário clica para digitar */
+form input:focus,
+form textarea:focus {
+    border-color: #e67e22; /* Brilha em laranja ao selecionar */
+}
+
+/* O Botão de Enviar (O Pedal que impulsiona) */
+form button[type="submit"] {
+    background-color: #e67e22;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 25px; /* Formato de pedal/roda */
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(230, 126, 34, 0.3);
+    transition: all 0.3s ease;
+}
+
+form button[type="submit"]:hover {
+    background-color: #d35400;
+    transform: translateY(-2px); /* Efeito de flutuar levemente */
+    box-shadow: 0 6px 12px rgba(211, 84, 0, 0.4);
+}
+
+/* ==========================================================================
+   RODAPÉ (O PARALAMAS)
+   ========================================================================== */
+footer {
+    background-color: #1a252f;
+    color: #95a5a6;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 60px;
+    border-top: 4px solid #34495e;
+}
+
+footer p {
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+footer em {
+    color: #e67e22;
+}
+
+/* RESPONSIVIDADE (Para funcionar bem em celulares) */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+    
+    header nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    main {
+        margin: 20px auto;
+    }
+    
+    section {
+        padding: 20px;
+    }
+}
